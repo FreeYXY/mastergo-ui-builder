@@ -1,0 +1,4 @@
+interface:
+  display_name: "MasterGo UI Builder"
+  short_description: "Generate engineering-grade iOS UI from MasterGo DSL"
+  default_prompt: "Use $mastergo-ui-builder to generate production-grade iOS UI code from this MasterGo link."
